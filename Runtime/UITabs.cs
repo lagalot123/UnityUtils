@@ -39,9 +39,10 @@ namespace UnityUtils.Runtime {
         }
 
         public void SetTab(int t) {
+            currentTab = t;
             for (int i = 0; i < tabs.Length; i++) {
-                if (tabs[i].activeSelf != (i == t))
-                    tabs[i].SetActive(i == t);
+                if (tabs[i].activeSelf != (i == currentTab))
+                    tabs[i].SetActive(i == currentTab);
 
                 if (tabSelectorOutlines != null && tabSelectorOutlines.Length > 0) {
                     tabSelectorOutlines[i].SetActive(i == currentTab);
