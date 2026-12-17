@@ -7,6 +7,9 @@ using Unity.Scripting.LifecycleManagement;
 
 
 namespace UnityUtils.Runtime {
+#if UNITY_6000_5_OR_NEWER
+    [AutoStaticsCleanup]
+#endif
     public abstract
 #if UNITY_6000_5_OR_NEWER
         partial
